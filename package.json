@@ -60,7 +60,7 @@
   "devDependencies": {
     "@babel/core": "^8.1.4",
     "@babel/polyfill": "^7.12.1",
-    "@babel/preset-env": "^8.1.4",
+    "@babel/preset-env": "^8.1.5",
     "@babel/preset-typescript": "^8.0.7",
     "@types/expect": "^24.3.2",
     "@types/highlight.js": "^10.1.0",
