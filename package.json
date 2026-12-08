@@ -58,7 +58,7 @@
     "stream-browserify": "^3.0.0"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.4",
+    "@babel/core": "^8.1.5",
     "@babel/polyfill": "^7.12.1",
     "@babel/preset-env": "^8.1.5",
     "@babel/preset-typescript": "^8.1.5",
