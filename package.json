@@ -71,7 +71,7 @@
     "babel-loader": "^10.1.1",
     "babel-plugin-polyfill-corejs3": "^1.0.0",
     "clean-webpack-plugin": "^4.0.0",
-    "core-js": "^3.51.0",
+    "core-js": "^3.52.0",
     "css-loader": "^7.1.5",
     "file-loader": "^6.2.0",
     "html-loader": "^5.1.0",
